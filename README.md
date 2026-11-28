@@ -4,7 +4,7 @@
 
 Shapes pour in from every edge, and each one is a curve: the game writes its equation as it appears. Survive the waves, level up, and turn your gun into something absurd.
 
-**[Play in your browser](https://YOUR-NAME.github.io/shotspire/)** · no install, works on desktop and mobile
+**[Play in your browser](https://petitdagasdas-rgb.github.io/shotspire/)** · no install, works on desktop and mobile
 
 ![Shotspire gameplay](screenshot.png)
 
