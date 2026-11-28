@@ -2,7 +2,7 @@
 
 *A survival shooter on a plane made of mathematics.*
 
-Download the game from index.html through RAW download
+Download the game from the files above through RAW download
 
 Shapes pour in from every edge, and each one is a curve: the game writes its equation as it appears. Survive the waves, level up, and turn your gun into something absurd.
 
