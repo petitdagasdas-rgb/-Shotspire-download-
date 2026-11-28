@@ -4,10 +4,6 @@
 
 Shapes pour in from every edge, and each one is a curve: the game writes its equation as it appears. Survive the waves, level up, and turn your gun into something absurd.
 
-**[Play in your browser](https://petitdagasdas-rgb.github.io/shotspire/)** · no install, works on desktop and mobile
-
-![Shotspire gameplay](screenshot.png)
-
 ## Features
 
 - **Runes that combine.** Gemstone runes pierce, split, ricochet, explode, freeze, burn and orbit. Stack them, fuse them, and choose the order they fire in, with Wait timers and AND links.
